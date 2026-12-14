@@ -1,39 +1,50 @@
-# Gradle files
+# ==========================================
+# Android-Kotlin-Mastery - .gitignore
+# ==========================================
+
+# Gradle
 .gradle/
-build/
+**/build/
 .kotlin/
 
-# Local configuration file (sdk path, etc)
+# Local SDK configuration
 local.properties
 
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
+# Android Studio
 captures/
 .externalNativeBuild/
 .cxx/
-*.aab
-*.apk
-output-metadata.json
-
-# IntelliJ
 *.iml
 .idea/
+
+# Android build outputs
+*.apk
+*.aab
+output-metadata.json
+
+# IntelliJ IDEA
 misc.xml
 deploymentTargetDropDown.xml
 render.experimental.xml
 
-# Keystore files
+# Keystore and signing credentials
 *.jks
 *.keystore
 
-# Google Services (e.g. APIs or Firebase)
+# Google Services / Firebase configuration
 google-services.json
 
-# Android Profiling
+# Android profiling
 *.hprof
+
+# Logs
+*.log
 
 # macOS
 .DS_Store
 **/.DS_Store
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
