@@ -13,9 +13,9 @@
 | Status | Meaning |
 |---|---|
 | NOT STARTED | Topic not yet studied |
-| IN PROGRESS | Currently learning |
+| IN PROGRESS | Currently learning; practical work or review remains |
 | PRACTICED | Examples and exercises attempted |
-| COMPLETED | Understood, practised and documented |
+| COMPLETED | Understood, practised, reviewed and documented |
 | NEEDS REVISION | Requires additional practice |
 
 ---
@@ -25,10 +25,10 @@
 | Topic | Status |
 |---|---|
 | Android Architecture | IN PROGRESS |
-| Android SDK | NOT STARTED |
-| Android Studio | NOT STARTED |
-| Project Structure | NOT STARTED |
-| Gradle | NOT STARTED |
+| Android SDK | IN PROGRESS |
+| Android Studio | IN PROGRESS |
+| Project Structure | PRACTICED |
+| Gradle | IN PROGRESS |
 | AndroidManifest.xml | NOT STARTED |
 | Application Class | NOT STARTED |
 | Activity | NOT STARTED |
@@ -156,7 +156,16 @@
 | Date | Module | Topics Studied | Next Topic |
 |---|---|---|---|
 | 14 Dec 2026 | Repository Setup | README and roadmap preparation | Android Architecture |
-| 15 Dec 2026 | Android Fundamentals | Android Architecture – lesson in progress | Complete architecture exercises |
+| 15 Dec 2026 | Android Fundamentals | Architecture, SDK, Android Studio, Project Structure and Gradle lessons; practical verification pending | Complete Gradle practical and exercises |
+
+## Pending Practical Verification
+
+- [ ] Complete Android Architecture quiz and explanation checkpoint.
+- [ ] Inspect SDK Manager and record `compileSdk`, `minSdk` and `targetSdk`.
+- [ ] Complete Android Studio tool-window exploration.
+- [x] Attempt and review Project Structure exercise.
+- [ ] Run Gradle Wrapper commands and inspect Gradle configuration files.
+- [ ] Complete Gradle exercises and interview review.
 
 ## Completion Rules
 
