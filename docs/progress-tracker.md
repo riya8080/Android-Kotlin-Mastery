@@ -1,0 +1,172 @@
+# Android Kotlin Mastery – Progress Tracker
+
+## Learning Details
+
+- **Start Date:** 14 December 2026
+- **First Intensive Milestone:** 18 December 2026
+- **Primary Language:** Kotlin
+- **Platform:** Native Android
+- **Learning Approach:** Concepts → Examples → Exercises → Mini Projects → Documentation
+
+## Progress Status Definitions
+
+| Status | Meaning |
+|---|---|
+| NOT STARTED | Topic not yet studied |
+| IN PROGRESS | Currently learning |
+| PRACTICED | Examples and exercises attempted |
+| COMPLETED | Understood, practised and documented |
+| NEEDS REVISION | Requires additional practice |
+
+---
+
+## Phase 1 – Android Fundamentals
+
+| Topic | Status |
+|---|---|
+| Android Architecture | IN PROGRESS |
+| Android SDK | NOT STARTED |
+| Android Studio | NOT STARTED |
+| Project Structure | NOT STARTED |
+| Gradle | NOT STARTED |
+| AndroidManifest.xml | NOT STARTED |
+| Application Class | NOT STARTED |
+| Activity | NOT STARTED |
+| Activity Lifecycle | NOT STARTED |
+| Context | NOT STARTED |
+| Intent | NOT STARTED |
+| Permissions | NOT STARTED |
+| Configuration Changes | NOT STARTED |
+| Process Death | NOT STARTED |
+
+## Phase 2 – Advanced Kotlin for Android
+
+| Topic | Status |
+|---|---|
+| Kotlin basics | COMPLETED |
+| Object-oriented programming | COMPLETED |
+| Null safety | COMPLETED |
+| Extension Functions | NOT STARTED |
+| Scope Functions | NOT STARTED |
+| Higher-Order Functions | NOT STARTED |
+| Generics | NOT STARTED |
+| Sealed Classes and Interfaces | NOT STARTED |
+| Delegation | NOT STARTED |
+
+## Phase 3 – Android UI Development
+
+| Topic | Status |
+|---|---|
+| XML Layouts | NOT STARTED |
+| ViewBinding | NOT STARTED |
+| RecyclerView | NOT STARTED |
+| Material Design | NOT STARTED |
+| Jetpack Compose Fundamentals | NOT STARTED |
+| Compose State | NOT STARTED |
+| Lists and Navigation in Compose | NOT STARTED |
+| Compose UI Testing | NOT STARTED |
+
+## Phase 4 – Architecture and Design Patterns
+
+| Topic | Status |
+|---|---|
+| MVVM | NOT STARTED |
+| Repository Pattern | NOT STARTED |
+| Clean Architecture | NOT STARTED |
+| Dependency Injection | NOT STARTED |
+| Hilt | NOT STARTED |
+| MVI | NOT STARTED |
+
+## Phase 5 – Asynchronous Programming
+
+| Topic | Status |
+|---|---|
+| Threads and Main Thread | NOT STARTED |
+| Kotlin Coroutines | NOT STARTED |
+| Dispatchers | NOT STARTED |
+| Structured Concurrency | NOT STARTED |
+| Flow | NOT STARTED |
+| StateFlow and SharedFlow | NOT STARTED |
+| Exception Handling | NOT STARTED |
+
+## Phase 6 – Jetpack Libraries and Data
+
+| Topic | Status |
+|---|---|
+| ViewModel | NOT STARTED |
+| Lifecycle | NOT STARTED |
+| Navigation | NOT STARTED |
+| Room Database | NOT STARTED |
+| DataStore | NOT STARTED |
+| WorkManager | NOT STARTED |
+| Paging | NOT STARTED |
+
+## Phase 7 – Networking
+
+| Topic | Status |
+|---|---|
+| REST API Fundamentals | NOT STARTED |
+| Retrofit | NOT STARTED |
+| OkHttp | NOT STARTED |
+| Kotlin Serialization | NOT STARTED |
+| API Error Handling | NOT STARTED |
+| Token and Session Management | NOT STARTED |
+| Offline Support | NOT STARTED |
+
+## Phase 8 – Advanced Android
+
+| Topic | Status |
+|---|---|
+| Bluetooth Low Energy (BLE) | NOT STARTED |
+| GATT | NOT STARTED |
+| NFC | NOT STARTED |
+| Android Keystore | NOT STARTED |
+| Firebase | NOT STARTED |
+| JNI and NDK | NOT STARTED |
+| On-device ML | NOT STARTED |
+
+## Phase 9 – Expert Engineering
+
+| Topic | Status |
+|---|---|
+| Memory Management | NOT STARTED |
+| Performance Optimization | NOT STARTED |
+| Battery Optimization | NOT STARTED |
+| App Security | NOT STARTED |
+| Gradle Optimization | NOT STARTED |
+| CI/CD | NOT STARTED |
+| Modularization | NOT STARTED |
+| Android System Design | NOT STARTED |
+
+## Phase 10 – Testing
+
+| Topic | Status |
+|---|---|
+| Unit Testing | NOT STARTED |
+| JUnit | NOT STARTED |
+| Mocking | NOT STARTED |
+| Coroutine Testing | NOT STARTED |
+| UI Testing | NOT STARTED |
+| Integration Testing | NOT STARTED |
+
+---
+
+## Learning Session Log
+
+| Date | Module | Topics Studied | Next Topic |
+|---|---|---|---|
+| 14 Dec 2026 | Repository Setup | README and roadmap preparation | Android Architecture |
+| 15 Dec 2026 | Android Fundamentals | Android Architecture – lesson in progress | Complete architecture exercises |
+
+## Completion Rules
+
+A topic can be marked COMPLETED only after:
+
+1. The concept is understood.
+2. Internal working is explained.
+3. Practical code or examples are completed.
+4. Exercises are attempted and reviewed.
+5. Interview questions are reviewed.
+6. Learning notes are saved in the repository.
+
+**Important:** Update this tracker after every learning session. Do not mark a topic completed just because the explanation was read.
