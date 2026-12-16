@@ -1,47 +1,48 @@
 package com.learning.androidmastery
 
+
+import android.content.Intent
 import android.os.Bundle
+import android.widget.Button
+import android.widget.TextView
 import androidx.activity.ComponentActivity
-import androidx.activity.compose.setContent
-import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import com.learning.androidmastery.ui.theme.ComposeFundamentalsTheme
+import androidx.activity.result.contract.ActivityResultContracts
+import kotlin.jvm.java
+
 
 class MainActivity : ComponentActivity() {
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
-        setContent {
-            ComposeFundamentalsTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+    private lateinit var tvResult: TextView
+    companion object {
+        const val EXTRA_PRODUCT_ID = "PRODUCT_ID"
+        const val EXTRA_RESULT_MESSAGE = "RESULT_MESSAGE"
+    }
+
+    private val productLauncher =
+        registerForActivityResult(
+            ActivityResultContracts.StartActivityForResult()
+        ) { result ->
+
+            if (result.resultCode == RESULT_OK) {
+
+                val message = result.data
+                    ?.getStringExtra(EXTRA_RESULT_MESSAGE)
+                tvResult.text = message ?: "No result received"
             }
         }
+
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+        tvResult = findViewById(R.id.tvResult)
+        val btnOpenProduct = findViewById<Button>(R.id.btnOpenProduct)
+
+        btnOpenProduct.setOnClickListener {
+            val intent = Intent(this, ProductActivity::class.java)
+            intent.putExtra(EXTRA_PRODUCT_ID, 101)
+            productLauncher.launch(intent)
+        }
+
     }
 }
 
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    ComposeFundamentalsTheme {
-        Greeting("Android")
-    }
-}

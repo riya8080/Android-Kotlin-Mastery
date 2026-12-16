@@ -29,15 +29,15 @@
 | Android Studio | IN PROGRESS |
 | Project Structure | PRACTICED |
 | Gradle | IN PROGRESS |
-| AndroidManifest.xml | NOT STARTED |
-| Application Class | NOT STARTED |
-| Activity | NOT STARTED |
-| Activity Lifecycle | NOT STARTED |
-| Context | NOT STARTED |
-| Intent | NOT STARTED |
-| Permissions | NOT STARTED |
-| Configuration Changes | NOT STARTED |
-| Process Death | NOT STARTED |
+| AndroidManifest.xml | IN PROGRESS |
+| Application Class | IN PROGRESS |
+| Activity | IN PROGRESS |
+| Activity Lifecycle | IN PROGRESS |
+| Context | IN PROGRESS |
+| Intent | IN PROGRESS |
+| Permissions | IN PROGRESS |
+| Configuration Changes | IN PROGRESS |
+| Process Death | IN PROGRESS |
 
 ## Phase 2 – Advanced Kotlin for Android
 
@@ -156,7 +156,8 @@
 | Date | Module | Topics Studied | Next Topic |
 |---|---|---|---|
 | 14 Dec 2026 | Repository Setup | README and roadmap preparation | Android Architecture |
-| 15 Dec 2026 | Android Fundamentals | Architecture, SDK, Android Studio, Project Structure and Gradle lessons; practical verification pending | Complete Gradle practical and exercises |
+| 15 Dec 2026 | Android Fundamentals | Architecture, SDK, Android Studio, Project Structure and Gradle | Manifest and Android components |
+| 16 Dec 2026 | Android Fundamentals | Manifest, Application Class, Activity, Activity Lifecycle, Context, Intent, Permissions, Configuration Changes and Process Death | Practical verification and Phase 1 review |
 
 ## Pending Practical Verification
 
@@ -166,6 +167,25 @@
 - [x] Attempt and review Project Structure exercise.
 - [ ] Run Gradle Wrapper commands and inspect Gradle configuration files.
 - [ ] Complete Gradle exercises and interview review.
+- [ ] Verify Manifest declarations and Application Class registration.
+- [ ] Run Activity and Activity Lifecycle examples.
+- [ ] Review Context usage and Activity Context versus Application Context.
+- [ ] Fix and run the Intent example; investigate the Open Product button crash using Logcat.
+- [ ] Verify BLE permission declarations and runtime permission handling.
+- [ ] Run the configuration-change counter example.
+- [ ] Practise restoring state using SavedStateHandle.
+- [ ] Save all lesson notes in their respective repository folders.
+- [ ] Review Phase 1 interview questions.
+
+## Day 1 Wrap-up
+
+**Date:** 16 December 2026
+
+- All 14 Android Fundamentals topics introduced.
+- Concept explanations and example code provided.
+- GitHub note drafts provided for the lessons.
+- Practical verification and documentation check-in remain pending.
+- Phase 1 is not yet marked COMPLETED.
 
 ## Completion Rules
 
